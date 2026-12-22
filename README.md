@@ -127,29 +127,29 @@ Django и ORM.
 <table width="100%">
 <tr><td valign="top" width="50%">
 
-<a href="https://github.com/Nikolai124/landing-coffee"><b>landing-coffee</b></a><br/><sub>HTML · 26 окт 2026</sub>
+<a href="https://github.com/Nikolai124/docker-fundamentals"><b>docker-fundamentals</b></a><br/><sub>HTML · 21 дек 2026</sub>
 
 </td><td valign="top" width="50%">
+
+<a href="https://github.com/Nikolai124/landing-coffee"><b>landing-coffee</b></a><br/><sub>HTML · 26 окт 2026</sub>
+
+</td></tr>
+<tr><td valign="top" width="50%">
 
 <a href="https://github.com/Nikolai124/bot-booking"><b>bot-booking</b></a><br/><sub>Python · 26 окт 2026</sub>
 
-</td></tr>
-<tr><td valign="top" width="50%">
+</td><td valign="top" width="50%">
 
 <a href="https://github.com/Nikolai124/company-site"><b>company-site</b></a><br/><sub>Python · 26 окт 2026</sub>
 
-</td><td valign="top" width="50%">
-
-<a href="https://github.com/Nikolai124/bot-vizitka"><b>bot-vizitka</b></a><br/><sub>Python · 26 окт 2026</sub>
-
 </td></tr>
 <tr><td valign="top" width="50%">
 
-<a href="https://github.com/Nikolai124/We-retravelingaroundMoscow"><b>We-retravelingaroundMoscow</b></a><br/><sub>JavaScript · 21 окт 2026</sub>
+<a href="https://github.com/Nikolai124/bot-vizitka"><b>bot-vizitka</b></a><br/><sub>Python · 26 окт 2026</sub>
 
 </td><td valign="top" width="50%">
 
-<a href="https://github.com/Nikolai124/Sneak-Max"><b>Sneak-Max</b></a><br/><sub>HTML · 31 авг 2026</sub>
+<a href="https://github.com/Nikolai124/We-retravelingaroundMoscow"><b>We-retravelingaroundMoscow</b></a><br/><sub>JavaScript · 21 окт 2026</sub>
 
 </td></tr>
 </table>
